@@ -55,7 +55,7 @@ let lato3 = prompt("Inserisci il terzo lato");
 
 function triangolo(a, b, c){
 
-    if(a === b && b === c){
+    if(a === b && a === c && b === c){
         return "Equilatero";
     }else if (a === b || a === c || b === c){
         return "Isoscele";
